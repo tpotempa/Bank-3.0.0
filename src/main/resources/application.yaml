@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: Bank
+
+  boot:
+    run:
+      debug: false
+
+server:
+  port: 8090
+
+camunda:
+  client:
+    mode: selfmanaged
+    enabled: true
+    auth:
+      method: none
+    grpc-address: "http://127.0.0.1:26500"
+    rest-address: "http://127.0.0.1:8080"
+
+  spring:
+      boot:
+        enable-auto-deployment: true
+
+  logging:
+    level:
+      io.camunda: DEBUG
